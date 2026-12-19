@@ -383,3 +383,12 @@ a { text-decoration: none; transition: color .25s ease; }
 /* Keep the footer's last line clear of the floating WhatsApp button */
 @media (min-width: 768px) { .footer-bottom { padding-right: 10.5rem; } }
 @media (max-width: 767.98px) { .footer-bottom { padding-bottom: 5.5rem; } }
+
+/* ---------- Policy / long-form text ---------- */
+.policy h2 { font-size: clamp(1.6rem, 2.6vw, 2rem); margin: 2.75rem 0 1rem; padding-top: 2rem; border-top: 1px solid var(--pf-line); }
+.policy ul { padding-left: 1.2rem; margin-bottom: 1.15rem; }
+.policy li { margin-bottom: .6rem; }
+.policy li::marker { color: var(--pf-brown); }
+.policy strong { font-weight: 500; color: var(--pf-charcoal); }
+.policy address { margin: 0; line-height: 1.9; }
+.policy a, .enquiry-form p a { text-decoration: underline; text-underline-offset: 3px; }
